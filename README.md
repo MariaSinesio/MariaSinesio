@@ -71,11 +71,12 @@ Suporte.
 </br>
 
 <div align="center">
-<a href="https://github.com/MariaSinesio/README.en.md.git">Do you speak english? I not have forgotten about you!</a>
+ <img src="/images/image.jpg"/>
 </div>
 
 </br>
 
 <div align="center">
- <img src="/images/image.jpg"/>
+<a href="https://github.com/MariaSinesio/README.en.md.git">Do you speak english? I not have forgotten about you!</a>
 </div>
+
